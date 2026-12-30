@@ -5,7 +5,8 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
 
-        features = "src/test/resources/CRUD.feature",
+        //features = "src/test/resources/CRUD.feature",
+        features = "src/test/resources/Invalid Test.feature",
 
         glue = {
                 "stepdefinitions",

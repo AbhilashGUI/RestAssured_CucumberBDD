@@ -5,12 +5,16 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
 
-        features = "src/test/resources/Invalid Test.feature",
+        //features = "src/test/resources/Booking.feature",
+        //features = "src/test/resources/CreateandUpdatebooking.feature",
+        //features="src/test/resources/Partialupdatebooking.feature",
+        features="src/test/resources/Deletebooking.feature",
 
-        glue = {
-                "stepdefinitions",
-                "hooks"
-        },
+        //glue = {"Independentcases.CreateandGet", "hooks"},
+        //glue = {"Independentcases.CreateandUpdate", "hooks"},
+        //glue = {"Independentcases.CreateandPartialupdate", "hooks"},
+        glue = {"Independentcases.CreateandDeletebooking", "hooks"},
+
 
         plugin = {
                 "pretty",
