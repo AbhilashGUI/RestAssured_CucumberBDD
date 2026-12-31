@@ -7,13 +7,14 @@ import io.cucumber.testng.CucumberOptions;
 
         //features = "src/test/resources/Booking.feature",
         //features = "src/test/resources/CreateandUpdatebooking.feature",
-        //features="src/test/resources/Partialupdatebooking.feature",
-        features="src/test/resources/Deletebooking.feature",
+        features="src/test/resources/Partialupdatebooking.feature",
+        //features="src/test/resources/Deletebooking.feature",
+
 
         //glue = {"Independentcases.CreateandGet", "hooks"},
         //glue = {"Independentcases.CreateandUpdate", "hooks"},
-        //glue = {"Independentcases.CreateandPartialupdate", "hooks"},
-        glue = {"Independentcases.CreateandDeletebooking", "hooks"},
+        glue = {"Independentcases.CreateandPartialupdate", "hooks"},
+        //glue = {"Independentcases.CreateandDelete", "hooks"},
 
 
         plugin = {
